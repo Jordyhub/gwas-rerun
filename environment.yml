@@ -1,0 +1,11 @@
+name: gwas-rerun
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - plink
+  - plink2
+  - pandas
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - jupyterlab
